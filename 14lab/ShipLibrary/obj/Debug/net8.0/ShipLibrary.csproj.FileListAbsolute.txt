@@ -1,0 +1,12 @@
+C:\Users\ritor\Desktop\PracticalWork14_Variant14\ShipLibrary\bin\Debug\net8.0\ShipLibrary.deps.json
+C:\Users\ritor\Desktop\PracticalWork14_Variant14\ShipLibrary\bin\Debug\net8.0\ShipLibrary.dll
+C:\Users\ritor\Desktop\PracticalWork14_Variant14\ShipLibrary\bin\Debug\net8.0\ShipLibrary.pdb
+C:\Users\ritor\Desktop\PracticalWork14_Variant14\ShipLibrary\obj\Debug\net8.0\ShipLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ritor\Desktop\PracticalWork14_Variant14\ShipLibrary\obj\Debug\net8.0\ShipLibrary.AssemblyInfoInputs.cache
+C:\Users\ritor\Desktop\PracticalWork14_Variant14\ShipLibrary\obj\Debug\net8.0\ShipLibrary.AssemblyInfo.cs
+C:\Users\ritor\Desktop\PracticalWork14_Variant14\ShipLibrary\obj\Debug\net8.0\ShipLibrary.csproj.CoreCompileInputs.cache
+C:\Users\ritor\Desktop\PracticalWork14_Variant14\ShipLibrary\obj\Debug\net8.0\ShipLibrary.dll
+C:\Users\ritor\Desktop\PracticalWork14_Variant14\ShipLibrary\obj\Debug\net8.0\refint\ShipLibrary.dll
+C:\Users\ritor\Desktop\PracticalWork14_Variant14\ShipLibrary\obj\Debug\net8.0\ShipLibrary.pdb
+C:\Users\ritor\Desktop\PracticalWork14_Variant14\ShipLibrary\obj\Debug\net8.0\ref\ShipLibrary.dll
+C:\Users\ritor\Desktop\PracticalWork14_Variant14\ShipLibrary\obj\Debug\net8.0\ShipLibr.8724CC34.Up2Date
