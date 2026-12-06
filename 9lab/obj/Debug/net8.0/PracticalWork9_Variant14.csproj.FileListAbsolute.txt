@@ -1,0 +1,16 @@
+C:\Users\ritor\Desktop\PracticalWork9_Variant14\bin\Debug\net8.0\PracticalWork9_Variant14.exe
+C:\Users\ritor\Desktop\PracticalWork9_Variant14\bin\Debug\net8.0\PracticalWork9_Variant14.deps.json
+C:\Users\ritor\Desktop\PracticalWork9_Variant14\bin\Debug\net8.0\PracticalWork9_Variant14.runtimeconfig.json
+C:\Users\ritor\Desktop\PracticalWork9_Variant14\bin\Debug\net8.0\PracticalWork9_Variant14.runtimeconfig.dev.json
+C:\Users\ritor\Desktop\PracticalWork9_Variant14\bin\Debug\net8.0\PracticalWork9_Variant14.dll
+C:\Users\ritor\Desktop\PracticalWork9_Variant14\bin\Debug\net8.0\PracticalWork9_Variant14.pdb
+C:\Users\ritor\Desktop\PracticalWork9_Variant14\obj\Debug\net8.0\PracticalWork9_Variant14.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ritor\Desktop\PracticalWork9_Variant14\obj\Debug\net8.0\PracticalWork9_Variant14.AssemblyInfoInputs.cache
+C:\Users\ritor\Desktop\PracticalWork9_Variant14\obj\Debug\net8.0\PracticalWork9_Variant14.AssemblyInfo.cs
+C:\Users\ritor\Desktop\PracticalWork9_Variant14\obj\Debug\net8.0\PracticalWork9_Variant14.csproj.CoreCompileInputs.cache
+C:\Users\ritor\Desktop\PracticalWork9_Variant14\obj\Debug\net8.0\PracticalWork9_Variant14.dll
+C:\Users\ritor\Desktop\PracticalWork9_Variant14\obj\Debug\net8.0\refint\PracticalWork9_Variant14.dll
+C:\Users\ritor\Desktop\PracticalWork9_Variant14\obj\Debug\net8.0\PracticalWork9_Variant14.pdb
+C:\Users\ritor\Desktop\PracticalWork9_Variant14\obj\Debug\net8.0\PracticalWork9_Variant14.genruntimeconfig.cache
+C:\Users\ritor\Desktop\PracticalWork9_Variant14\obj\Debug\net8.0\ref\PracticalWork9_Variant14.dll
+C:\Users\ritor\Desktop\PracticalWork9_Variant14\obj\Debug\net8.0\Practica.87AD66E8.Up2Date

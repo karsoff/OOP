@@ -1,0 +1,16 @@
+C:\Users\ritor\Desktop\9lab\bin\Debug\net8.0\PracticheskaiaZadacha9.exe
+C:\Users\ritor\Desktop\9lab\bin\Debug\net8.0\PracticheskaiaZadacha9.deps.json
+C:\Users\ritor\Desktop\9lab\bin\Debug\net8.0\PracticheskaiaZadacha9.runtimeconfig.json
+C:\Users\ritor\Desktop\9lab\bin\Debug\net8.0\PracticheskaiaZadacha9.runtimeconfig.dev.json
+C:\Users\ritor\Desktop\9lab\bin\Debug\net8.0\PracticheskaiaZadacha9.dll
+C:\Users\ritor\Desktop\9lab\bin\Debug\net8.0\PracticheskaiaZadacha9.pdb
+C:\Users\ritor\Desktop\9lab\obj\Debug\net8.0\PracticheskaiaZadacha9.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ritor\Desktop\9lab\obj\Debug\net8.0\PracticheskaiaZadacha9.AssemblyInfoInputs.cache
+C:\Users\ritor\Desktop\9lab\obj\Debug\net8.0\PracticheskaiaZadacha9.AssemblyInfo.cs
+C:\Users\ritor\Desktop\9lab\obj\Debug\net8.0\PracticheskaiaZadacha9.csproj.CoreCompileInputs.cache
+C:\Users\ritor\Desktop\9lab\obj\Debug\net8.0\PracticheskaiaZadacha9.dll
+C:\Users\ritor\Desktop\9lab\obj\Debug\net8.0\refint\PracticheskaiaZadacha9.dll
+C:\Users\ritor\Desktop\9lab\obj\Debug\net8.0\PracticheskaiaZadacha9.pdb
+C:\Users\ritor\Desktop\9lab\obj\Debug\net8.0\PracticheskaiaZadacha9.genruntimeconfig.cache
+C:\Users\ritor\Desktop\9lab\obj\Debug\net8.0\ref\PracticheskaiaZadacha9.dll
+C:\Users\ritor\Desktop\9lab\obj\Debug\net8.0\Practich.84DE4174.Up2Date
